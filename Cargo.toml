@@ -1,0 +1,12 @@
+[package]
+name = "sshclip"
+version = "0.1.0"
+edition = "2024"
+description = "Copy remote file or stdin content into your local clipboard over SSH via OSC 52 (with tmux support)"
+license = "MIT"
+readme = "README.md"
+documentation = "https://docs.rs/sshclip"
+keywords = ["ssh", "clipboard", "osc52", "tmux", "terminal"]
+categories = ["command-line-utilities"]
+
+[dependencies]
